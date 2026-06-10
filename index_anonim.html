@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[NAZWA FIRMY] — Instalacje wod-kan, grzewcze i ogrzewanie podłogowe | Rzeszów</title>
+<meta name="description" content="[NAZWA FIRMY] Sp. z o.o. — hydraulik z Rzeszowa. Instalacje wodno-kanalizacyjne, centralne ogrzewanie i montaż ogrzewania podłogowego. Ocena 5,0 w Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#062430;
+    --deep:#0a3340;
+    --deep-2:#0d4250;
+    --aqua:#16a6b8;
+    --aqua-bright:#2fd6c6;
+    --pex:#5bbd46;
+    --copper:#c4703c;
+    --paper:#f3f8f9;
+    --mist:#e2edef;
+    --white:#ffffff;
+    --muted:#5d7178;
+    --line:#d4e2e5;
+    --line-dark:rgba(255,255,255,.12);
+    --shadow:0 18px 50px -24px rgba(6,36,48,.45);
+    --radius:18px;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.display{font-family:'Sora',sans-serif;line-height:1.08;letter-spacing:-.02em}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--aqua);font-weight:500;
+    display:inline-flex;align-items:center;gap:10px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--aqua);display:inline-block}
+  .eyebrow.light{color:var(--aqua-bright)}
+  .eyebrow.light::before{background:var(--aqua-bright)}
+
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:'Sora',sans-serif;font-weight:600;font-size:15px;
+    padding:14px 26px;border-radius:999px;border:1.5px solid transparent;
+    cursor:pointer;transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{background:var(--aqua);color:#fff;box-shadow:0 10px 24px -12px rgba(22,166,184,.9)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px -12px rgba(22,166,184,.9)}
+  .btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+  .btn svg{width:17px;height:17px}
+
+  /* ---------- NAV ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(243,248,249,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .brand{display:flex;align-items:center;gap:12px;font-family:'Sora',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em}
+  .brand .logo{width:40px;height:40px;flex:none}
+  .brand small{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+  .nav-links{display:flex;align-items:center;gap:34px}
+  .nav-links a{font-size:15px;font-weight:500;color:var(--ink);opacity:.78;transition:opacity .2s}
+  .nav-links a:hover{opacity:1}
+  .nav-cta{display:flex;align-items:center;gap:16px}
+  .nav-phone{font-family:'Sora',sans-serif;font-weight:600;font-size:15px;display:flex;align-items:center;gap:8px}
+  .nav-phone svg{width:16px;height:16px;color:var(--aqua)}
+  .menu-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px}
+  .menu-toggle svg{width:26px;height:26px}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg svg{width:100%;height:100%}
+  .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 80% 10%, transparent, rgba(6,36,48,.65) 70%);z-index:1;pointer-events:none}
+  .hero-inner{position:relative;z-index:2;padding:96px 0 110px;max-width:760px}
+  .hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;margin:22px 0 22px}
+  .hero h1 .accent{color:var(--aqua-bright)}
+  .hero p.lead{font-size:clamp(1.05rem,2.2vw,1.3rem);color:rgba(255,255,255,.82);max-width:560px;margin-bottom:34px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .rating-chip{display:flex;align-items:center;gap:12px;margin-top:40px;padding:12px 18px;border:1px solid var(--line-dark);border-radius:14px;background:rgba(255,255,255,.04);width:fit-content;backdrop-filter:blur(6px)}
+  .rating-chip .stars{color:#ffc24a;font-size:17px;letter-spacing:2px}
+  .rating-chip strong{font-family:'Sora',sans-serif;font-size:18px}
+  .rating-chip span{font-size:13px;color:rgba(255,255,255,.65)}
+  .rating-chip .g{width:18px;height:18px}
+
+  /* ---------- TRUST STRIP ---------- */
+  .strip{background:var(--deep);color:#fff}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:34px 24px}
+  .strip .item .k{font-family:'Sora',sans-serif;font-weight:700;font-size:1.7rem;color:var(--aqua-bright)}
+  .strip .item .v{font-size:14px;color:rgba(255,255,255,.72)}
+
+  /* ---------- SECTION SHARED ---------- */
+  section.block{padding:96px 0}
+  .head{max-width:640px;margin-bottom:54px}
+  .head h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:700;margin:16px 0 14px}
+  .head p{color:var(--muted);font-size:1.05rem}
+
+  /* ---------- SERVICES ---------- */
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 28px;transition:transform .25s ease, box-shadow .25s ease, border-color .25s;
+    position:relative;overflow:hidden;
+  }
+  .card::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--aqua);transition:width .3s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+  .card:hover::before{width:100%}
+  .card.feature{background:var(--deep);color:#fff;border-color:transparent}
+  .card.feature .ico{background:rgba(255,255,255,.1)}
+  .card.feature p{color:rgba(255,255,255,.78)}
+  .card.feature::before{background:var(--pex)}
+  .card .ico{width:48px;height:48px;border-radius:12px;background:var(--mist);display:grid;place-items:center;margin-bottom:20px;color:var(--aqua)}
+  .card.feature .ico{color:var(--pex)}
+  .card .ico svg{width:24px;height:24px}
+  .card h3{font-size:1.2rem;font-weight:600;margin-bottom:10px}
+  .card p{color:var(--muted);font-size:.97rem}
+  .tag{position:absolute;top:22px;right:22px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--pex);border:1px solid rgba(91,189,70,.4);padding:4px 9px;border-radius:999px}
+
+  /* ---------- ABOUT / WHY ---------- */
+  .why{background:var(--ink);color:#fff}
+  .why-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+  .why-list{display:flex;flex-direction:column;gap:8px;margin-top:30px}
+  .why-list .row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line-dark)}
+  .why-list .row:last-child{border-bottom:none}
+  .why-list .chk{flex:none;width:26px;height:26px;border-radius:50%;background:rgba(91,189,70,.16);display:grid;place-items:center;color:var(--pex);margin-top:2px}
+  .why-list .chk svg{width:14px;height:14px}
+  .why-list h4{font-family:'Sora',sans-serif;font-weight:600;font-size:1.05rem;margin-bottom:2px}
+  .why-list p{font-size:.92rem;color:rgba(255,255,255,.7)}
+  .why h2{color:#fff}
+  .why .head p{color:rgba(255,255,255,.72)}
+  .panel{
+    border-radius:22px;border:1px solid var(--line-dark);overflow:hidden;
+    background:linear-gradient(160deg,var(--deep-2),var(--deep));padding:6px;
+  }
+  .panel-inner{border-radius:18px;background:rgba(0,0,0,.18);padding:34px 32px}
+  .panel .coord{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--aqua-bright);letter-spacing:.1em}
+  .panel h3{font-size:1.5rem;margin:14px 0 18px}
+  .panel p{color:rgba(255,255,255,.78);font-size:.97rem;margin-bottom:24px}
+  .panel .mini{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .panel .mini .n{font-family:'Sora',sans-serif;font-size:1.8rem;font-weight:700;color:#fff}
+  .panel .mini .l{font-size:.82rem;color:rgba(255,255,255,.6)}
+
+  /* ---------- PROCESS ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .step{position:relative;padding-top:26px}
+  .step .num{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--aqua);letter-spacing:.1em}
+  .step::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--line)}
+  .step::after{content:"";position:absolute;top:0;left:0;width:38px;height:2px;background:var(--aqua)}
+  .step h3{font-size:1.12rem;font-weight:600;margin:14px 0 8px}
+  .step p{color:var(--muted);font-size:.94rem}
+
+  /* ---------- REVIEWS ---------- */
+  .reviews{background:var(--mist)}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .rev{background:#fff;border-radius:var(--radius);padding:28px;border:1px solid var(--line)}
+  .rev .stars{color:#ffc24a;letter-spacing:2px;font-size:15px;margin-bottom:14px}
+  .rev p{font-size:.97rem;margin-bottom:18px}
+  .rev .who{display:flex;align-items:center;gap:12px}
+  .rev .av{width:38px;height:38px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-family:'Sora',sans-serif;font-weight:600;font-size:15px}
+  .rev .who b{font-family:'Sora',sans-serif;font-size:.95rem;display:block}
+  .rev .who span{font-size:.8rem;color:var(--muted)}
+
+  /* ---------- CONTACT ---------- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .info-row{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .info-row:first-of-type{padding-top:0}
+  .info-row .ico{flex:none;width:46px;height:46px;border-radius:12px;background:var(--mist);display:grid;place-items:center;color:var(--aqua)}
+  .info-row .ico svg{width:21px;height:21px}
+  .info-row .l{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .info-row .v{font-family:'Sora',sans-serif;font-weight:600;font-size:1.08rem;margin-top:3px}
+  .info-row .v a:hover{color:var(--aqua)}
+  .info-row .sub{font-size:.88rem;color:var(--muted);margin-top:2px}
+
+  form{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:34px}
+  form h3{font-size:1.4rem;margin-bottom:6px}
+  form .fhint{color:var(--muted);font-size:.92rem;margin-bottom:24px}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-size:.85rem;font-weight:600;margin-bottom:7px}
+  .field input,.field textarea{
+    width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;
+    font-family:inherit;font-size:.97rem;background:var(--paper);transition:border-color .2s, box-shadow .2s;
+  }
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 3px rgba(22,166,184,.16);background:#fff}
+  .field textarea{resize:vertical;min-height:110px}
+  form .btn{width:100%;justify-content:center;margin-top:6px}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink);color:#fff;padding:64px 0 30px}
+  .foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:44px;border-bottom:1px solid var(--line-dark)}
+  .foot-top .brand{color:#fff;margin-bottom:16px}
+  .foot-top p{color:rgba(255,255,255,.65);font-size:.94rem;max-width:320px}
+  .foot-col h5{font-family:'Sora',sans-serif;font-size:.85rem;text-transform:uppercase;letter-spacing:.12em;color:var(--aqua-bright);margin-bottom:16px}
+  .foot-col a,.foot-col span{display:block;color:rgba(255,255,255,.72);font-size:.94rem;margin-bottom:10px}
+  .foot-col a:hover{color:#fff}
+  .foot-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:24px;font-size:.84rem;color:rgba(255,255,255,.5);flex-wrap:wrap;gap:12px}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media(max-width:900px){
+    .nav-links{display:none}
+    .menu-toggle{display:block}
+    .nav-cta .nav-phone span{display:none}
+    .services,.rev-grid{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr;gap:30px}
+    .strip .wrap{grid-template-columns:1fr 1fr;gap:28px}
+    .why-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+    .foot-top{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:600px){
+    section.block{padding:70px 0}
+    .services,.rev-grid,.steps{grid-template-columns:1fr}
+    .strip .wrap{grid-template-columns:1fr 1fr}
+    .hero-inner{padding:70px 0 84px}
+    .foot-top{grid-template-columns:1fr}
+    .hero-actions{flex-direction:column;align-items:stretch}
+    .hero-actions .btn{justify-content:center}
+  }
+
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="[NAZWA FIRMY] — strona główna">
+      <svg class="logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="40" height="40" rx="11" fill="#062430"/>
+        <path d="M20 8c4.5 5.5 8 9.2 8 14a8 8 0 1 1-16 0c0-4.8 3.5-8.5 8-14Z" fill="#2fd6c6"/>
+        <path d="M20 16c2.2 2.7 3.6 4.4 3.6 6.8a3.6 3.6 0 1 1-7.2 0c0-2.4 1.4-4.1 3.6-6.8Z" fill="#062430"/>
+      </svg>
+      <span>[NAZWA FIRMY]<small>Hydraulik · Rzeszów</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#uslugi">Usługi</a>
+      <a href="#firma">Firma</a>
+      <a href="#proces">Jak pracujemy</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+48000000000" class="nav-phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92Z"/></svg>
+        <span>000 000 000</span>
+      </a>
+      <a href="#kontakt" class="btn btn-dark">Zapytaj o wycenę</a>
+    </div>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').style.display = document.querySelector('.nav-links').style.display==='flex'?'none':'flex'">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true">
+    <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="pipeGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#16a6b8" stop-opacity=".55"/>
+          <stop offset="100%" stop-color="#2fd6c6" stop-opacity=".15"/>
+        </linearGradient>
+        <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#2fd6c6" stop-opacity="0"/>
+          <stop offset="50%" stop-color="#5bbd46"/>
+          <stop offset="100%" stop-color="#2fd6c6" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <!-- serpentine underfloor-heating loop, echoing the photo -->
+      <path id="loop" d="M-40 120 H780 a70 70 0 0 1 0 140 H80 a70 70 0 0 0 0 140 H780 a70 70 0 0 1 0 140 H-40"
+            fill="none" stroke="url(#pipeGrad)" stroke-width="26" stroke-linecap="round"/>
+      <path d="M-40 120 H780 a70 70 0 0 1 0 140 H80 a70 70 0 0 0 0 140 H780 a70 70 0 0 1 0 140 H-40"
+            fill="none" stroke="#2fd6c6" stroke-width="2.5" stroke-linecap="round" opacity=".5"
+            stroke-dasharray="14 22">
+        <animate attributeName="stroke-dashoffset" from="0" to="-360" dur="9s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-40 120 H780 a70 70 0 0 1 0 140 H80 a70 70 0 0 0 0 140 H780 a70 70 0 0 1 0 140 H-40"
+            fill="none" stroke="url(#flowGrad)" stroke-width="10" stroke-linecap="round"
+            stroke-dasharray="160 1500">
+        <animate attributeName="stroke-dashoffset" from="1660" to="0" dur="6s" repeatCount="indefinite"/>
+      </path>
+    </svg>
+  </div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow light">Instalacje sanitarne i grzewcze</span>
+    <h1>Instalacje, które po&nbsp;prostu <span class="accent">działają.</span></h1>
+    <p class="lead">Projektujemy i montujemy instalacje wodno-kanalizacyjne, centralne ogrzewanie oraz ogrzewanie podłogowe. Czysto, terminowo i z gwarancją na wykonane prace.</p>
+    <div class="hero-actions">
+      <a href="tel:+48000000000" class="btn btn-primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92Z"/></svg>
+        Zadzwoń: 000 000 000
+      </a>
+      <a href="#uslugi" class="btn btn-ghost">Zobacz usługi</a>
+    </div>
+    <div class="rating-chip">
+      <svg class="g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34A21.99 21.99 0 0 0 2 24c0 3.55.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg>
+      <span class="stars">★★★★★</span>
+      <div><strong>5,0</strong> <span>/ 8 opinii w Google</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST STRIP ===== -->
+<section class="strip">
+  <div class="wrap">
+    <div class="item"><div class="k">5,0★</div><div class="v">Średnia ocen klientów w Google</div></div>
+    <div class="item"><div class="k">Wod-kan</div><div class="v">Instalacje wodne i kanalizacyjne</div></div>
+    <div class="item"><div class="k">C.O.</div><div class="v">Ogrzewanie i podłogówka</div></div>
+    <div class="item"><div class="k">Rzeszów</div><div class="v">Rzeszów i okolice</div></div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="block" id="uslugi">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Usługi</span>
+      <h2>Kompleksowe instalacje od projektu po odbiór</h2>
+      <p>Realizujemy montaż w domach jednorodzinnych, mieszkaniach i obiektach komercyjnych — od stanu surowego aż po uruchomienie.</p>
+    </div>
+    <div class="services">
+
+      <article class="card feature">
+        <span class="tag">Specjalność</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18" transform="rotate(0)"/><path d="M3 6c3 0 3 12 6 12s3-12 6-12 3 12 6 12"/></svg></div>
+        <h3>Ogrzewanie podłogowe</h3>
+        <p>Projekt i montaż pętli grzewczych, rozdzielacze, układanie rur na izolacji, próby ciśnieniowe i przygotowanie pod wylewkę.</p>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7Z"/></svg></div>
+        <h3>Instalacje wod-kan</h3>
+        <p>Rozprowadzenie wody zimnej i ciepłej, kanalizacja, podłączenie urządzeń i armatury w nowych oraz remontowanych obiektach.</p>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v13"/><path d="M9 21v-6h6v6"/><path d="M9 10h.01M15 10h.01"/></svg></div>
+        <h3>Centralne ogrzewanie</h3>
+        <p>Montaż kotłowni, grzejników, rozdzielaczy i instalacji c.o. Dobór źródła ciepła dopasowanego do budynku i potrzeb.</p>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></div>
+        <h3>Pompy ciepła i OZE</h3>
+        <p>Montaż i podłączenie pomp ciepła oraz integracja z istniejącą instalacją grzewczą — niższe rachunki i większy komfort.</p>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h3>Łazienki i biały montaż</h3>
+        <p>Przeróbki instalacji pod nowy układ łazienki, montaż wanien, kabin, umywalek, WC oraz baterii i armatury.</p>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.6 5.6L3 18v3h3l6.1-6.1a4 4 0 0 0 5.6-5.6l-2.5 2.5-2.1-.6-.6-2.1 2.7-2.7Z"/></svg></div>
+        <h3>Serwis i awarie</h3>
+        <p>Usuwanie usterek, wymiana podzespołów, przeglądy oraz modernizacja starszych instalacji wodnych i grzewczych.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY US ===== -->
+<section class="block why" id="firma">
+  <div class="wrap why-grid">
+    <div>
+      <div class="head" style="margin-bottom:0">
+        <span class="eyebrow light">Dlaczego my</span>
+        <h2>Rzetelny wykonawca, na którym można polegać</h2>
+        <p>[NAZWA FIRMY] Sp. z o.o. to firma instalacyjna z Rzeszowa. Pracujemy dokładnie, dotrzymujemy terminów i zostawiamy po sobie porządek.</p>
+      </div>
+      <div class="why-list">
+        <div class="row">
+          <span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <div><h4>Najwyższa ocena klientów</h4><p>5,0 / 5 w Google — komfort i jakość potwierdzone przez tych, dla których pracowaliśmy.</p></div>
+        </div>
+        <div class="row">
+          <span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <div><h4>Sprawdzone materiały</h4><p>Pracujemy na komponentach renomowanych producentów — to przekłada się na trwałość instalacji.</p></div>
+        </div>
+        <div class="row">
+          <span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <div><h4>Wycena bez zobowiązań</h4><p>Wyceniamy zakres prac przejrzyście, zanim podejmiesz decyzję. Bez ukrytych kosztów.</p></div>
+        </div>
+        <div class="row">
+          <span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <div><h4>Gwarancja na prace</h4><p>Bierzemy odpowiedzialność za to, co montujemy — z gwarancją i wsparciem serwisowym.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-inner">
+        <div class="coord">[Lokalizacja]</div>
+        <h3>Działamy w Rzeszowie i okolicach</h3>
+        <p>[Adres firmy], [kod pocztowy] [miasto]. Skontaktuj się, by umówić oględziny i bezpłatną wycenę inwestycji.</p>
+        <div class="mini">
+          <div><div class="n">Pon–Pt</div><div class="l">07:00 – 17:00</div></div>
+          <div><div class="n">000 000 000</div><div class="l">Zadzwoń lub napisz</div></div>
+        </div>
+        <a href="#kontakt" class="btn btn-primary" style="margin-top:26px">Umów wycenę</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="block" id="proces">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Jak pracujemy</span>
+      <h2>Cztery kroki do gotowej instalacji</h2>
+      <p>Przejrzysty proces od pierwszego kontaktu aż po odbiór i serwis — wiesz, czego się spodziewać na każdym etapie.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="num">01</div><h3>Kontakt i oględziny</h3><p>Rozmawiamy o potrzebach, oglądamy obiekt i ustalamy zakres prac.</p></div>
+      <div class="step"><div class="num">02</div><h3>Wycena i dobór</h3><p>Proponujemy rozwiązania i materiały, przygotowujemy jasną wycenę.</p></div>
+      <div class="step"><div class="num">03</div><h3>Montaż instalacji</h3><p>Realizujemy prace zgodnie z ustaleniami, dbając o porządek i terminy.</p></div>
+      <div class="step"><div class="num">04</div><h3>Próby i odbiór</h3><p>Wykonujemy próby ciśnieniowe, uruchomienie i przekazujemy gotową instalację.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="block reviews" id="opinie">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Opinie</span>
+      <h2>Ocena 5,0 od naszych klientów</h2>
+      <p>Poniższe opinie to przykłady — po publikacji warto podmienić je na realne cytaty z wizytówki Google.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <p>Fachowo, terminowo i bez bałaganu. Ogrzewanie podłogowe zostało zrobione dokładnie tak, jak ustaliliśmy. Polecam z czystym sumieniem.</p>
+        <div class="who"><span class="av">K</span><div><b>Klient z Rzeszowa</b><span>Ogrzewanie podłogowe</span></div></div>
+      </div>
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <p>Pełen profesjonalizm od wyceny po odbiór. Wszystko wyjaśnione, instalacja działa bez zarzutu. Współpraca godna polecenia.</p>
+        <div class="who"><span class="av">M</span><div><b>Inwestor prywatny</b><span>Instalacja wod-kan</span></div></div>
+      </div>
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <p>Szybki kontakt, konkretne podejście i uczciwa cena. Dokładnie taka firma, jakiej szukałem do remontu. Dziękuję!</p>
+        <div class="who"><span class="av">A</span><div><b>Klient indywidualny</b><span>Łazienka i c.o.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="block" id="kontakt">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Kontakt</span>
+      <h2>Porozmawiajmy o Twojej instalacji</h2>
+      <p>Zadzwoń lub wyślij zapytanie — oddzwonimy i umówimy bezpłatną wycenę.</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="info-row">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92Z"/></svg></span>
+          <div><div class="l">Telefon</div><div class="v"><a href="tel:+48000000000">000 000 000</a></div></div>
+        </div>
+        <div class="info-row">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><div class="l">Adres</div><div class="v">[Ulica i numer]</div><div class="sub">[Kod pocztowy, miasto]</div></div>
+        </div>
+        <div class="info-row">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div><div class="l">Godziny otwarcia</div><div class="v">Pon – Pt: 07:00 – 17:00</div><div class="sub">Sob – Niedz: zamknięte</div></div>
+        </div>
+        <div class="info-row">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/></svg></span>
+          <div><div class="l">Firma</div><div class="v">[NAZWA FIRMY] Sp. z o.o.</div><div class="sub">Hydraulik · instalacje sanitarne i grzewcze</div></div>
+        </div>
+        <a href="https://maps.google.com/" target="_blank" rel="noopener" class="btn btn-dark" style="margin-top:26px">Wyznacz trasę w Mapach Google</a>
+      </div>
+
+      <form onsubmit="event.preventDefault(); this.querySelector('.fhint').textContent='Dziękujemy! Aby formularz wysyłał wiadomości, podłącz go do skrzynki e-mail lub usługi formularzy.'; this.querySelector('.fhint').style.color='#16a6b8';">
+        <h3>Zapytanie o wycenę</h3>
+        <p class="fhint">Wypełnij krótki formularz, a oddzwonimy z propozycją.</p>
+        <div class="field"><label for="imie">Imię i nazwisko</label><input id="imie" type="text" placeholder="Jan Kowalski" required></div>
+        <div class="field"><label for="tel">Telefon</label><input id="tel" type="tel" placeholder="600 000 000" required></div>
+        <div class="field"><label for="zakres">Czego dotyczy zapytanie?</label><input id="zakres" type="text" placeholder="np. ogrzewanie podłogowe w domu"></div>
+        <div class="field"><label for="opis">Opis</label><textarea id="opis" placeholder="Krótko opisz inwestycję i termin..."></textarea></div>
+        <button type="submit" class="btn btn-primary">Wyślij zapytanie</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="brand">
+          <svg class="logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="40" height="40" rx="11" fill="#0a3340"/>
+            <path d="M20 8c4.5 5.5 8 9.2 8 14a8 8 0 1 1-16 0c0-4.8 3.5-8.5 8-14Z" fill="#2fd6c6"/>
+            <path d="M20 16c2.2 2.7 3.6 4.4 3.6 6.8a3.6 3.6 0 1 1-7.2 0c0-2.4 1.4-4.1 3.6-6.8Z" fill="#0a3340"/>
+          </svg>
+          <span>[NAZWA FIRMY]<small>Sp. z o.o.</small></span>
+        </div>
+        <p>Instalacje wodno-kanalizacyjne, centralne ogrzewanie i ogrzewanie podłogowe w Rzeszowie i okolicach.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Usługi</h5>
+        <a href="#uslugi">Ogrzewanie podłogowe</a>
+        <a href="#uslugi">Instalacje wod-kan</a>
+        <a href="#uslugi">Centralne ogrzewanie</a>
+        <a href="#uslugi">Serwis i awarie</a>
+      </div>
+      <div class="foot-col">
+        <h5>Kontakt</h5>
+        <a href="tel:+48000000000">000 000 000</a>
+        <span>[Ulica i numer]</span>
+        <span>[Kod pocztowy, miasto]</span>
+        <span>Pon–Pt: 07:00–17:00</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 [NAZWA FIRMY] Sp. z o.o. Wszelkie prawa zastrzeżone.</span>
+      <span>Rzeszów · woj. podkarpackie</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
